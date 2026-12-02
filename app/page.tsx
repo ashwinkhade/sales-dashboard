@@ -120,7 +120,7 @@ export default function Home() {
         </nav>
         <div className="side-label side-label-lower">PREFERENCES</div>
         <nav className="side-nav"><a className="nav-item" href="#settings"><Icon name="settings" /> Settings</a></nav>
-        <div className="sidebar-bottom"><div className="help-card"><div className="help-icon">✦</div><b>Need a hand?</b><p>Visit our help center for quick answers.</p><a href="mailto:hello@example.com">Get support <span>↗</span></a></div><div className="profile"><div className="profile-avatar">AK</div><div><b>Alex Kim</b><span>Store administrator</span></div><button className="more-button" aria-label="Profile options">···</button></div></div>
+        <div className="sidebar-bottom"><div className="help-card"><div className="help-icon">✦</div><b>Need a hand?</b><p>Visit our help center for quick answers.</p><a href="mailto:hello@example.com">Get support <span>↗</span></a></div><div className="profile"><div className="profile-avatar">AK</div><div><b>Ashwin Khade</b><span>Store administrator</span></div><button className="more-button" aria-label="Profile options">···</button></div></div>
       </aside>
 
       <section className="main-content" id="overview">
