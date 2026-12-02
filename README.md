@@ -4,7 +4,7 @@ A responsive sales analytics dashboard inspired by the supplied sales overview r
 
 ## Preview
 
-Open the live dashboard: [sales-dashboard-zcar.vercel.app](https://sales-dashboard-zcar.vercel.app)
+Open the live dashboard: [](https://sales-dashboard-ashwinkhade.vercel.app/)
 
 ## Features
 
